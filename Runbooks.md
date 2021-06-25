@@ -12,8 +12,8 @@ The build failed because the process exited too early. This probably means the s
 
 Cause:
 
-  > Could be due to node evacuation on the cluster
+  > Not enough memory: see [npm-run-build-exits-too-early](https://create-react-app.dev/docs/troubleshooting/#npm-run-build-exits-too-early)
 
 Solution:
 
-  > Restart the jobs on github actions
+  > Increase the request for memory higher than 2Gi
