@@ -12,35 +12,36 @@
 
 ## User features
 
-- [ ] Sign Up / Register
+- [X] Sign Up / Register
 - [ ] Confirm registration by email
 - [ ] Update profile
 - [ ] Recover password
-- [ ] Log in / out
+- [X] Log in / out
 - [ ] Unregister
 - [ ] Export reports
 
 ## Submitter Features
 
-- [ ] Create a new project
-- [ ] View/Edit projects
-  - [ ] Update general information
-  - [ ] Update contacts
-  - [ ] Add a KPI
-  - [ ] Add a milestone
-  - [ ] Add an objective
-- [ ] Submit reports
-  - [ ] Update status
-  - [ ] Update milestones
-  - [ ] Update objectives
-  - [ ] Update KPI progress
-  - [ ] Update financial information
+- [X] Create a new project
+- [X] View/Edit projects
+  - [X] Update general information
+  - [X] Update contacts
+  - [X] Add a KPI
+  - [X] Add a milestone
+  - [X] Add an objective
+- [X] Edit/Submit reports
+  - [X] Update status
+  - [X] Update milestones
+  - [X] Update objectives
+  - [X] Update KPI progress
+  - [X] Update financial information
+  - [X] Save/submit reports
 
 ## Financial Analyst
 
 - [ ] Review reports
-  - [ ] View reports
-  - [ ] Update report status
+  - [X] View reports
+  - [X] Update report status
   - [ ] Manage comments / issues
 
 ## Executives
