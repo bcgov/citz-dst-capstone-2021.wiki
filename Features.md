@@ -18,6 +18,7 @@
 - [ ] Recover password
 - [ ] Log in / out
 - [ ] Unregister
+- [ ] Export reports
 
 ## Submitter Features
 
@@ -63,3 +64,8 @@
   - [ ] Back up data
   - [ ] Restore data
   - [ ] Upload previous reports from spreadsheets
+
+## Nonfunctional requirements
+
+- [ ] Single Sign-On / Directory integration
+- [ ] Role-Based Access Control
