@@ -70,3 +70,4 @@
 
 - [ ] Single Sign-On / Directory integration
 - [ ] Role-Based Access Control
+- [ ] Logging
