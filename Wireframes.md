@@ -10,6 +10,34 @@
 
 ## Submitter Frames
 
+**WS2 - List Projects**
+
+![WS2 - List Projects](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS2-list-projects.png?raw=true)
+
+**WS2 - List Projects: Menu Expanded**
+
+![WS2 - List Projects: Menu Expanded](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS2-menu-expanded.png?raw=true)
+
+**WS10-a - Report Details: Project Info**
+
+![WS10-a - Report Details: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-a-qr-details-project-info.png?raw=true)
+
+**WS10-b - Report Details: Status Summary**
+
+![WS10-b - Report Details: Status Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-b-qr-details-status-summary.png?raw=true)
+
+**WS10-c - Report Details: Finance Info**
+
+![WS10-c - Report Details: Finance Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-c-qr-details-finance-info.png?raw=true)
+
+**WS10-d - Report Details: Milestones**
+
+![WS10-d - Report Details: Milestones](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-d-qr-details-milestones.png?raw=true)
+
+**WS10-e - Report Details: Objectives**
+
+![WS10-e - Report Details: Objectives](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-e-qr-details-objectives.png?raw=true)
+
 ## Finance Analyst Frames
 
 **WFA1 - Finance Analyst Dashboard**
