@@ -107,6 +107,132 @@ Intelligence - 4/5
 * Prepare Internal Reports
 
 ## Finance Analyst
+The Finance Analyst role should not be confused with a project's financial contact. The Finance Analyst role refers to the DIO's Finance Analyst who reviews submitted quarterly reports and provides summaries for executives and decision makers.
+
+### Jason Newman
+
+Jason is a member of the DIO's finance team and is primarily responsible for reviewing and summarizing quarterly reporting data from projects. Jason could be considered an expert at this and works efficiently to review and summarize reports quicker than average.
+
+* DIO Finance Analyst
+* Age 38
+* newmanj@example.com
+
+**Key Goals:**
+
+Deliver summary of quarterly reports for Directors to use as talking points.
+
+**Key Concerns:**
+
+Overall status of reports (green, yellow, red)
+
+Able to summarize accurate quarterly report statuses and financial health.
+
+**Success Definition:**
+
+Able to summarize quarterly report information and identify any projects that require intervention or audit.
+
+**User Story:**
+
+As a Finance Analyst I want accurate data so that I can properly identify projects that require follow up.
+
+As a Finance Analyst I want a tool that is adaptable so that I can aggregate project data into a master summary.
+
+As a Finance Analyst I want access to submitters & stakeholders so that I can follow up with submitters.
+
+As a Finance Analyst I want time to prepare reports & investigate anomalies so that I can review details of quarterly reports for each project.
+
+As a Finance Analyst I want time to prepare reports & investigate anomalies so that I can collaborate with Auditors.
+
+As a Finance Analyst I want a tool that is reliable so that I can receive submitted quarterly reports.
+
+**Personality Traits**
+Openness - 3/5
+Conscientiousness - 4/5
+Extraversion - 1/5
+Agreeableness - 5/5
+Stability - 5/5
+Intelligence - 5/5
+
+**Needs**
+* Accurate Data
+* Access to Submitters & Stakeholders
+* Time to prepare reports & investigate anomalies
+* Tool that is reliable
+* Tool that is adaptable
+
+**Jobs to Do**
+* Receive Submitted Quarterly Reports
+* Review Details of Quarterly Report for Each Project
+* Identify Projects to Audit
+* Aggregate Project Data into Master Sheet
+* Follow up with Submitters
+* Collaborates with Auditors
+
+### Mary Mulnch
+Mary is a member of the DIO's finance team and due to family commitments works a 4-day week. She also picks her children up from school and works an offset schedule of 7:00AM - 2:30PM.
+
+* Finance Manager
+* Age 41
+
+**Key Goals:**
+
+Deliver summary of quarterly reports for Directors to use as talking points.
+
+**Key Concerns:**
+
+Overall status of reports (green, yellow, red)
+
+Able to summarize accurate quarterly report statuses and financial health.
+
+Information is accessible (if people leave she can maintain operations)
+
+**Success Definition:**
+
+Able to summarize quarterly report information and identify any projects that require intervention or audit.
+
+System is efficient (her time is limited)
+
+**User Stories:**
+
+As a Finance Analyst I want access to information outside of normal business hours so that I can review details of quarterly reports for each project.
+
+As a Finance Analyst I want accurate data so that I can properly identify projects that require follow up.
+
+As a Finance Analyst I want a tool that is adaptable so that I can aggregate project data into a master summary.
+
+As a Finance Analyst I want access to submitters & stakeholders so that I can follow up with submitters.
+
+As a Finance Analyst I want time to prepare reports & investigate anomalies so that I can review details of quarterly reports for each project.
+
+As a Finance Analyst I want time to prepare reports & investigate anomalies so that I can collaborate with Auditors.
+
+As a Finance Analyst I want a tool that is reliable so that I can receive submitted quarterly reports.
+
+**Personality Traits**
+Openness - 5/5
+Conscientiousness - 3/5
+Extraversion - 4/5
+Agreeableness - 5/5
+Stability - 4/5
+Intelligence - 3/5
+
+**Needs**
+* As a result of working a 4 day week with an offset schedule she still requires access to information
+* Accurate Data
+* Access to Submitters & Stakeholders
+* Time to prepare reports & investigate anomalies
+* Tool that is reliable
+* Tool that is adaptable
+
+**Jobs to Do**
+* Receive Submitted Quarterly Reports
+* Review Details of Quarterly Report for Each Project
+* Identify Projects to Audit
+* Aggregate Project Data into Master Sheet
+* Follow up with Submitters
+* Collaborates with Auditors
+* Tasked with change management within branch
+* Responsible for reviews in copperleaf c55
 
 ## Data Analyst
 
