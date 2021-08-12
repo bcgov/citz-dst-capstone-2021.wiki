@@ -20,7 +20,7 @@ _See [interview notes](#interview-notes) to view research that personas are base
 Ministry Submitters are responsible for completing and submitting quarterly reports for their projects to the DIO.
 
 ### Christina Allen
-_Experienced PM currently managing a project to improve Data Warehousing for BC Libraries._
+_"Experienced PM currently managing a project to improve Data Warehousing for BC Libraries."_
 
 Familiar with standard office software such as MS Office and can learn proprietary software with minimal training. Christina has excellent soft skills and is self organized. Open to adopting new systems and applications that improve workflow.
 * Project Manager
@@ -244,10 +244,162 @@ Intelligence - 3/5
 * Responsible for reviews in copperleaf c55
 
 ## Data Analyst
+The Data Analyst is responsible for querying reporting data and performing audit oversight. An Auditor can be considered a Data Analyst in the context of this application.
+
+### Kim Ye
+> We did not conduct a formal interview on the Data Analyst or Auditor, so this is a partial persona.
+
+**Key Goals:**
+
+Provide data driven information to stakeholders
+
+Robust data management capabilities
+
+**Key Concerns:**
+
+Data integrity & accessibility
+
+**Success Definition:**
+
+Able generate adhoc reports and queries
+
+**Needs**
+* System is always available
+* System is secure & robust
+* Access to Financial Analyst
+
+**Jobs to Do**
+* Load & Extract Data
+* Maintain Database
+* Create custom queries/reports
+* Performs Audit Oversight
 
 ## Executive
+Executives are a diverse group of personas who are concerned with being able to easily access, read, and interpret reporting data to aid in decision making. Primary goals for executives may differ more than our other personas.
+
+> ⚠️ We did not complete our interviews with all executives, so these are partial personas. Further user research may be required for this group.
+
+### Caroline Smith
+_"My primary goal is to assess that we are making proper use of taxpayers’ money and that project teams are on track to deliver what they said they would."_
+
+**Key Goals:**
+
+To assess that we are making proper use of taxpayer's money.
+
+Project teams are supported and on track to deliver what they promised.
+
+Relationship of trust with project teams so that they feel comfortable reaching out to address any issues early on.
+
+**Key Concerns:**
+
+Difficulty capturing performance in reports that is not focused around finances.
+
+**Success Definition:**
+
+Project teams have the support they need to succeed in their objectives and outcomes.
+
+**Personality Traits**
+Openness - 4/5
+Conscientiousness - 5/5
+Extraversion - 5/5
+Agreeableness - 5/5
+Stability - 5/5
+Intelligence - 5/5
+
+### Richard Ire
+Rick is an inclusive boss who believes in the use of IM/IT to foster the aims of Government to promote a culture of diversity for all citizens of the province of British Columbia.
+
+Rick is accountable for all IM/IT initiatives in the public sector.
+
+Rick believes in the adoption of cloud based technologies to improve public services for all citizens.
+
+**Key Goals:**
+* To be identified
+**Key Concerns:**
+* To be identified
+**Success Definition:**
+* To be identified
+
+**Personality Traits**
+Openness - 4/5
+Conscientiousness - 4/5
+Extraversion - 3/5
+Agreeableness - 5/5
+Stability - 5/5
+Intelligence - 3/5
+
+### Ruth Spicer
+_"Being the CDO requires me to know where the money is being allocated"_
+
+Ruth is a no-nonsense executive who simply wants to get the work done, and done well. She is strict about deadlines and delays, but lacks the time to be concerned with the minute details.
+
+**Key Goals:**
+* To be identified
+**Key Concerns:**
+* To be identified
+**Success Definition:**
+* To be identified
+
+**Personality Traits**
+Openness - 5/5
+Conscientiousness - 5/5
+Extraversion - 3/5
+Agreeableness - 3/5
+Stability - 5/5
+Intelligence - 5/5
+
+**Needs**
+* Timely access to information
+* Aware of projects that may require intervention
+* Provides regular updates
+
+**Jobs to Do**
+* Provide information to GCIO (status, variance, early warning, etc.)
+* Manages the investment portfolio (Authorizes, tracks)
+* Engages senior executives across government
+* Communicates initiatives and opportunities
 
 ## Site Admin
+The Site Admin is responsible for maintaining operations for the reporting application. This involves approving new users and projects as well as being able to assign roles to users.
+
+### Derek Tule
+Derek is a cool guy that loves to assign roles and create accounts for new users. He is eager to help with any issues people might have with their accounts or access.
+
+**Key Goals:**
+
+Ensure users have access to the system and have appropriate roles assigned to their accounts.
+
+**Key Concerns:**
+
+User's have access to what they require and no more
+
+System is available to users when they need it
+
+**Success Definition:**
+
+Able to maintain system operations and security goals
+
+**User Stories:**
+
+As an Admin I want training to maintain the system so that I can maintain system operations.
+
+As an Admin I want skills to maintain the system so that I can create new users.
+
+As an Admin I want skills to maintain the system so that I can assign roles to users.
+
+As an Admin I want system documentation so that I can maintain the system.
+
+As an Admin I want a backup who can step in on days when I flex so that the system operations can be maintained.
+
+**Needs**
+* Skills to maintain system (training)
+* System documentation
+* Takes flex time (one day off every 2nd week; need backup to fill role)
+
+**Jobs to Do**
+* Creates new Users
+* Assigns Roles to Users
+* Maintain System
 
 # Interview Notes
 
