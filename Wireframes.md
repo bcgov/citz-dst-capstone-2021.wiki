@@ -31,3 +31,19 @@
 **WFA3-c - Review Report - Finance Info**
 
 ![WFA3-c - Review Report - Finance Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA3-c-review-report-finance-info.png?raw=true)
+
+**WFA3-d - Review Report - Objectives**
+
+![WFA3-d - Review Report - Objectives](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA3-d-review-report-objectives.png?raw=true)
+
+**WFA3-e - Review Report - Milestones**
+
+![WFA3-e - Review Report - Milestones](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA3-e-review-report-milestones.png?raw=true)
+
+**WFA5 - Quarterly Report Summary**
+
+![WFA5 - Quarterly Report Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA5-quarterly-report-summary.png?raw=true)
+
+**WFA6 - Ministry Quarterly Report Summary**
+
+![WFA6 - Ministry Quarterly Report Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA6-ministry-quarterly-report-summary.png?raw=true)
