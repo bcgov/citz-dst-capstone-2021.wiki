@@ -65,6 +65,47 @@ Intelligence - 4/5
 * Provide Quarterly Report
 * Primary Contact for the Project
 
+### Luke Walters
+
+Luke has plenty of experience leading projects and is successful in his area of expertise. He is a visual and tactile person. He prefers to rely in his tried and true methods of organizing his work on lists, post-its, and spreadsheets. Luke is hesitant to learn new technologies due to being uncomfortable with computers.
+
+* Project Lead
+* Age 43
+* Report Writer
+* waltersl@example.com
+
+**Key Goals:**
+
+Coordinate with team to collect the information necessary to complete a quarterly report.
+
+**Key Concerns:**
+
+Confusing or difficult to understand report filing process.
+
+**Success Definition:**
+
+Able to gather the required information from the team without subsequent meetings.
+
+**User Story:**
+
+As a Project Lead I want to be able to leave and return to a report so that I can liaise with other project leads & managers to obtain information.
+
+**Personality Traits**
+Openness - 4/5
+Conscientiousness - 5/5
+Extraversion - 3/5
+Agreeableness - 4/5
+Stability - 3/5
+Intelligence - 4/5
+
+**Needs**
+* Provide Monthly Status Reports to PM (Christina)
+
+**Jobs to Do**
+* Fills in for Project Manager (Christina)
+* Liaise with other project leads & managers to obtain information
+* Prepare Internal Reports
+
 ## Finance Analyst
 
 ## Data Analyst
