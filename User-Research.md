@@ -17,6 +17,134 @@
 
 # Interview Notes
 
+## Submitter Interview Notes:
+### Report Submission Process:
+* Who can submit a quarterly report?
+  * Quarterly reports are submitted by project managers/leads to our team which is the Investment Portfolio Office under our IT division for the Natural Resource Ministries. Each report is reviewed and revised based on conversations with the PM. Since we have more than a dozen capital funded projects at one time, we first meet with our Director to review the reports, mostly focussing on issues and those reports that are not overall GREEN.
+  * In addition, we meet with our financial lead to ensure budgets, spends, etc. are up-to-date for that period, and fill in details not normally tracked by the PM, like Sitting in Ministry and JV’d to OCIO.
+  * Once that review is complete, then it will get reviewed by our Exec Director (who is acting on behalf of the NRM CIO) and who can approve them individually. We don’t review individual submissions with our ED as we normally discuss any issues using a spreadsheet summary.
+  * At this point, we revise based on any feedback, and the review is complete. All of the reports (and any other supporting documents) are attached to an email and sent by our Director to the DIO prior to the deadline.
+* How do you know when it is time to submit a quarterly report for a project?
+  * The DIO publishes a calendar, but we have an idea when they are due which is normally confirmed by email along with any specific instructions (which we normally get a little late) related to that reporting period. FYI, there are actually 5 reports required due to their being a Q3a and Q3b report submission.
+  * Perhaps obvious; the reporting cycles generally align with fiscal quarters.  Fiscal year is April 1 to March 31 with quarters ending June 30, September 30, December 31, and March 31.
+* Roughly how long does it take you to fill out a report?
+  * A report that is submitted by a PM could take anywhere from a couple hours to a day to complete. The follow-up from my team normally adds a couple hours for each report due to the review, meetings with approvers, revisions, etc. (could be longer if there  are any concerns with the status of the project or quality of the status report). Our finance person also adds content which is probably 30 minutes per report.
+* Once a report is filled out, how do you submit that report?  
+  * Via email to DIO.
+* How do you handle information that remains unchanged between reports?
+  * Tombstone data remains unchanged, but for the most part, much of the report does change each quarter. The DIO asks for specific information in Q3a and Q3b, and the Q4 reports require additional submissions, like Accomplishments and Close Out Reports.
+  * Tombstone data generally remains unchanged but may be updated if there is a change in sponsor, project manager, or other contact.  That section of the status report also includes % Complete, Estimated Date of Project Completion and Project Phase (if applicable) so those get updated each reporting period.
+  * Information in Status, Objectives, and Milestones may also remain unchanged and, particularly in the Milestones, may be left for historical purposes.  The stated Objectives are generally not changed.
+
+### Report & Project Information:
+* The cover of each report has a version field, how is versioning handled? Are there any standards, or is it up to each project team to decide?
+  * We ignore versioning. (and the cover page)
+* How is the % complete of a project calculated?
+  * It could be based on Milestones % complete, or spend/budget, or just an increment over the previous % complete based on time left on the project.
+  * % Complete is subjective though generally based on comments above (would add deliverables as well).
+* Is there a need to assign more than one person to sponsor, manager, and financial contact?
+  * Not normally, but there can be more than one PM.
+  * If more than one ministry is sponsoring the initiative, there could be more than one sponsor or just the lead ministry sponsor listed.
+* Is the job title optional for sponsor, manager, and financial contact?
+  * Yes, currently it is free-form.
+* Is there a rule for the start date of a project? For example, the first day of any quarter?
+  * We don’t have a rule, however, a project is assumed to have to submit a quarterly report even if the project has not started.
+  * Start date may align with the funding approval for the initiative (e.g. if funding was approved for the start of a fiscal, April 1 might be stated as the start of the project – assuming the project was not significantly delayed for some reason).
+* How do you define reporting periods? Should the start date of a reporting period be the end date of the previous reporting period?
+  * Reporting periods normally start at the first day of the quarter/month, and end on the last day of the quarter/month. However, we always want our reports to reflect what is currently known or committed to.
+* How do you define phases?
+  * Phases most often correspond to significant milestones or deliverables within a project lifecycle. (these may also align with the Systems Development Life Cycle or Agile phases)
+* Is there any information that you feel the quarterly report does not capture that should be captured?
+  * If a project is being delivered by an Agile team, then the report may require different information, for example, milestones might not be relevant, but business value might be. One suggestion I would have is the identification of target groups that will benefit from the project, and when they will benefit, or how much effort/burn is proportioned to each target group.
+  * The current status report fits best with the historical waterfall methodology and does not fully align with the shift in how initiatives are being delivered now (e.g. Agile, DevOps, Iterative).  Reporting on the benefits/value of the initiatives could be enhanced.
+* Are there any areas of the current report that you feel may be vague or find subjective?
+  * I am not sure why the JV and Sitting in ministry is part of the report. It should be tracked, but not in the report as it is not something that the PMs are involved in. In general, the reports we receive from PMs are too wordy, open to interpretation, and often overly technical. I am not sure PMs can offer objective narratives.
+  * All the comment boxes are free form (not sure that could be changed; however, some parameters on what to include may be useful).  PMs/leads determine the milestones that are entered and the range of interpretation of what to include is vast.  Of note, our team (IPG) reviews the status reports with a lens on ensuring clarity and the appropriate level of information is provided.
+
+### Milestones
+* During a project milestones may need to be adjusted, such as the planned finished date changing. Is there a process for this, and if so what is that process?
+  * Milestones are adjusted on a regular basis by the PMs. Baseline target dates are ideological. Milestones are added or cancelled based on project governance committees and priorities.
+* Can the start date of a milestone also change?
+  * Certainly, if it has not been started yet.
+* Is there a process for approving and adding new milestones to a project? If so, what is that process?
+  * No process in relation to the report, but there would be a project governance component to approve new milestones. Some project create milestones for each deployment, whereas some create milestones for each deliverable, or phase.
+* How do you define a status of "Not Started" for a milestone? Is it typically 0% progress, or is there another definition?
+  * 0% would typically be equivalent to Not Started. Milestones that are not started, but are in the report, reflect placeholders for work/deliverables that are a priority to start at a later date.
+  * Overall for milestones, our team (IPG), at a high level, reviews and monitors milestones for progression and completion as part of the status reporting cycle.
+
+### 2021-05-12: General Questions on Reporting Process
+Summary of points brought up:
+* Financial lead fills in report details not tracked by PM (Project Manager)
+* PM/PL submits report to portfolio office under IT division for Natural Resources Ministries
+* Individual reports are reviewed and revised based on conversations with PM
+* Due to large number of projects, portfolio manager and team meet with director to review reports.
+* 5 reports due each year since there is a Q3a and Q3b report.
+  * Q3a is only concerned with the financials for the treasury board
+  * Q3b is the actual Q3 close report. Treasury board does not need master sheet that actual close provides.
+* There can be more than one ministry to a project, in which case one ministry is designated the lead.
+* Portfolio Manager expressed a desire to add target groups that benefit from a project and when they will benefit as well as effort/burn rate.
+* Current reporting system supports waterfall method but BC Gov is adopting agile more and more.
+* Risks should have mitigation strategy
+* PMs lack experience and use lots of acronyms
+* After approval Portfolio Manager's director submits report to Executive Director (ED) then to OCIO
+* OCIO is like a bank to other ministries. Expenses are charged to OCIO and projects are financed every quarter.
+* OCIO handles budget allocation
+* OCIO is interested in amount JVd, PM does not care
+* Desire to see OCIO move reporting to support agile projects
+* There are Agile teams that don’t end or have milestones
+* Agile teams work in an iterative process
+* Traditional reporting methods are invasive to agile teams
+* Milestones may not be achieved by the original date set at the beginning of a project
+* Project or program can have multiple work streams, resulting in overlapping milestones
+* Milestone ordering is subjective and up to the PM
+* Milestones tend to have too much detail
+* Green status, not a lot of description required
+* Yellow/Red status, needs more info.
+  * Identify standard types of questions/fields to classify reasons why a project may be falling behind
+  * These fields should be mandatory
+  * Should be understandable at “sea level” or for non-technical users
+* CFO is Chief Financial Officer and CIO is Chief Information Officer
+* Measurables are difficult to build into a team
+* One report template is passed around
+* Summary email is sent each quarter
+
+### 2021-06-01: Further Quarterly Report Questions
+* From our last meeting we got the impression that quarterly reports are also used internally to assess overall project health. If this is correct, can you elaborate on how your team uses these reports and what fields you find most useful?
+  * This is correct. The team looks at statuses, milestones, % complete, risks & issues. Special attention is paid to yellow/red statuses.
+* Does your team create their own spreadsheet summaries to discuss issues with the ED? If so, what information is used in these summaries?
+  * Information is transposed into tracking sheets that are used to create internal dashboards. These internal dashboards are typically used for monthly status reports. They also track non-capital projects in addition to capital projects, but those are outside the scope of this project.
+* When you revise a report with a project manager, is it done through an in-person meeting, telephone call, or virtual meeting?
+  * Prior to covid these meetings were typically held in person. During covid these discussions have moved to virtual meetings and phone calls. These meetings typically focus on acquiring clarity as to why a status is red or yellow.
+  * This review stage functions as a quality control step to ensure the level of writing is appropriate for the audience. Portfolio Analyst and Portfolio Manager's team ensures that there is not too much or too little detail in the comments of the report.
+  * Finance team confirms the financials that PM enters and ensures that JV info is correct. The Director is the one who physically submits the reports to the OCIO on behalf of the CIO.
+* Q4 reports require additional submissions such as Accomplishments and Close Out Reports.
+  * Are there any other submissions that Q4 reports require?
+    * Not usually
+  * What do these submissions consist of?
+    * Accomplishments are fiscally based and cover what the project team did in that fiscal year. The format for this submission is open text/free form text. Typically focuses on business case objectives and any major deliverables.
+    * Close out covers the entire project/initiative. This speaks back to objectives and accomplishments.
+* If Q3a is only concerned with the financials, what is the project manager’s involvement in these reports?
+  * Project manager still enters financial details usually since they are aware of incoming invoices that need to be captured.
+* Are the non-financial fields in the Q3a reports used to provide some context to the financials?
+  * Non financial information is still used in the Q3a report, but this is used informally to check in on a project’s status and can also be used to provide context towards financials.
+* Are reporting due dates typically not clear until the email with specific instructions about that reporting period is sent out?
+  * Reporting due dates are clear however sometimes specific instructions for a reporting period are sent out late. This typically causes delays for submitters due to having to revise or adjust their reports to adhere to any recently announced changes in the instructions.
+  * Special instructions are not usually sent out for Q1 and Q2 reports but are often sent for Q3a, Q3b, and Q4 reports.
+* How far in advance of reporting deadlines should project managers and teams be notified when it is time to submit a quarterly report?
+  * Instructions should be sent out early enough to give about 3 weeks to complete their quarterly reports. It takes the PMs about 2 weeks to complete a report and it takes about 1 week for the IPO to follow up and ensure everything is correct before submission to OCIO.
+  * There is a calendar posted to reference due dates and reports are usually expected within 10 days of the end of a quarter.
+* You mentioned that a summary email is sent out each quarter. What are the contents of this email?
+  * Portfolio Manager’s team sends out an email that consists of dates that reports are due, any special instructions required for that quarter’s report. OCIO instructions are also summarized or expanded upon in this email.
+
+#### Project Questions (Less Report Specific):
+* Would organizing milestones by workstream be of value to project teams in situations where there are multiple work streams and overlapping milestones?
+  * This could help on a project level basis but is not a high priority for submitters.
+* Are business objectives typically defined when a project is first created?
+  * Business objectives are typically defined as concept case business cases when a project is first approved. Business case objectives are developed from refining these concept cases. 9/10 times funding is released after approval.
+* If business objectives rarely change, would it be reasonable to require context for any changes made to objectives?
+  * If major changes are made to objectives or the overall scope of a project a change request must be initiated. This is usually done if a project needs more time or more money.
+  * Change requests can also be initiated by a change in Gov’t such as in an election. Change requests are captured both internally and externally.
+
 ## Finance Analyst Interview Notes:
 ### 2021-04-28: Quarterly Reports
 * Quarterly basis status reports; glimpse into each of the projects and used to track health of funding. These reports are used to see if they are on track or if there are any issues preventing them from fully utilizing their funding.
