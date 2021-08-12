@@ -109,8 +109,11 @@ See [Search projects and reports](#search-projects-and-reports)
 ### Logging
 
 - AS-IS
-  - No logging requirements
-  - Log format - 
+  - No logging
+
+- TO-BE
+  - Access logs
+  - Error logs
 
 ### Keycloak and BC Gov Directory integration
 
