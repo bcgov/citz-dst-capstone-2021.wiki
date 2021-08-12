@@ -47,7 +47,7 @@
 
 ## Executives
 
- - [ ] View statistics
+- [ ] View statistics
   - [ ] KPI progress trends
   - [ ] Forecasted vs expected cost trends
   - [ ] Budgets by ministries
