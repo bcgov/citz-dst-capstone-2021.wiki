@@ -41,6 +41,7 @@
 
 - [ ] Review reports
   - [X] View reports
+  - [ ] View report changes
   - [X] Update report status
   - [ ] Manage comments / issues
 
@@ -66,8 +67,26 @@
   - [ ] Restore data
   - [ ] Upload previous reports from spreadsheets
 
-## Nonfunctional requirements
+## System features
+
+- [ ] Report comment threads
+
+- [ ] Notifications
+  - [ ] View notifications
+  - [ ] Notify by email
+  - [ ] Notification target events
+    - [ ] User registration
+    - [ ] User registration approval
+    - [ ] Password reset
+    - [ ] Role assignment
+    - [ ] Report submission
+    - [ ] Report update
+    - [ ] Review update
+
+- [X] REST APIs
 
 - [ ] Single Sign-On / Directory integration
+
 - [ ] Role-Based Access Control
+
 - [ ] Logging
