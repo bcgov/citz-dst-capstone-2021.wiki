@@ -39,6 +39,7 @@
 
 ## Financial Analyst
 
+- [ ] Financial analyst's dashboard
 - [ ] Review reports
   - [X] View reports
   - [ ] View report changes
@@ -47,12 +48,14 @@
 
 ## Executives
 
-- [ ] View statistics - Dashboard
-  - [ ] KPI progress trends
-  - [ ] Forecasted vs expected cost trends
-  - [ ] Budgets by ministries
+- [ ] Executive's Dashboard
+- [ ] KPI progress trends
+- [ ] Forecasted vs expected cost trends
+- [ ] Budgets by ministries
 
 ## Admin Features
+
+- [ ] Admin's dashboard
 
 - [ ] Manage users
   - [ ] Approve user registration
