@@ -8,6 +8,62 @@
 _See [interview notes](#interview-notes) to view research that personas are based off of._
 
 ## Ministry Submitter
+Ministry Submitters are responsible for completing and submitting quarterly reports for their projects to the DIO.
+
+### Christina Allen
+_Experienced PM currently managing a project to improve Data Warehousing for BC Libraries._
+
+Familiar with standard office software such as MS Office and can learn proprietary software with minimal training. Christina has excellent soft skills and is self organized. Open to adopting new systems and applications that improve workflow.
+* Project Manager
+* Age 35
+* allenc@example.com
+
+**Key Goals:**
+
+Deliver accurate quarterly reports in a timely manor.
+
+**Key Concerns:**
+
+Lack of information required to complete report.
+
+Confusing or difficult to understand report filing process.
+
+**Success Definition:**
+
+Able to submit an accurate report with high data integrity without exterior intervention.
+
+**User Story:**
+
+As a PM I want a form that is efficient and easy to use so that I can prepare a quarterly report.
+
+As a PM I want to be notified of reporting instructions 3 weeks prior to the reporting deadline.
+
+As a PM I want credible data and timely access to information so that I can analyze and prepare data for a report.
+
+As a PM I want to know who a project's contacts and stakeholders are so that I can act as the primary contact for a report.
+
+**Personality Traits**
+Openness - 3/5
+Conscientiousness - 5/5
+Extraversion - 4/5
+Agreeableness - 4/5
+Stability - 5/5
+Intelligence - 4/5
+
+**Needs**
+* Timely access to information
+* Credible data
+* Understand workflow and processes
+* Efficient and easy to learn tools
+* Knows who to contact and who stakeholders are
+* Adequate time to prepare reports
+* 3 weeks notice of specific reporting instructions prior to reporting deadline
+
+**Jobs to Do**
+* Obtain Project Data (interface with project team)
+* Analyze/Prepare Data
+* Provide Quarterly Report
+* Primary Contact for the Project
 
 ## Finance Analyst
 
