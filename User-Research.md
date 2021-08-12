@@ -41,7 +41,7 @@
   * Need to see if a project team has gone rogue
 * DIO receives approx. 94 reports each quarter
 * Percentage complete is critical, but people are too subjective.
-* Submission of the document itself is currently via email and Nicholas has to chase offices for particular projects. How can we fix this? There are too many emails and phone calls.
+* Submission of the document itself is currently via email and Finance Analyst has to chase offices for particular projects. How can we fix this? There are too many emails and phone calls.
 * 3 weeks before due, emails are sent out to ministry partners to get said reports submitted. They all have a copy of the template. Other ministry stakeholders seem to have their own calendar that they use as well.
 * There are situations where dates of completion change.
   * How do we check that they are not changing dates on their own
@@ -86,7 +86,7 @@
    c. Report is then compared to previous reports from project to screen for data inconsistencies or un-tracked changes (such as milestone dates).
    d. Report information is entered into summary status report.
    e. Information from summary status report is aggregated into a per ministry breakdown of funding allocation, approved changes, forecast, etc.
-   f. This overview is confirmed to be correct by Nicholas and Shashank
+   f. This overview is confirmed to be correct by Finance Analyst and Shashank
 2. The Q4 report summary does not have data filled out towards the bottom of the spreadsheet. Is this due to it currently being in progress?
   * Yes
 3. When a ministry’s spend is under budget the summary sheet highlights it as red while over spend is left black. Does this indicate that a project under budget is a higher concern than an over budget project?
@@ -96,7 +96,7 @@
 5. When a project’s spend is over/under budget, are there specific variance thresholds that signify varying levels of concern?
   * Yes, and this variance is usually measured in dollars not %. Generally if a project is over/under by 50k is when there is cause for concern. Small projects may use the % variance to flag a project if it has a small budget.
 6. How long does the summarization process take per project roughly?
-  * 30-40 min (15-20 for Nicholas due to experience) per project if there is nothing to follow up on. It can vary due to amount of detail in a report
+  * 30-40 min (15-20 for current Finance Analyst due to experience) per project if there is nothing to follow up on. It can vary due to amount of detail in a report
 7. Our assumption is one of the more time consuming portions of summarizing a report is distilling the comments in a report. Is this correct?
   * Yes, this is due to the free form nature of these fields. No set in stone structure but the type of information to include in report comments is usually hashed out during the project approval phase. This is an area where we can investigate methods of improvement
 8. Currently, milestones and dates are manually cross referenced between reports to ensure they haven’t been changed. Are there any other fields that you have to check for consistency between reports as well?
@@ -131,3 +131,22 @@
 * Yes (this was answered with some hesitancy, so we may want to confirm this answer)
 11. After a report has been submitted, who is supposed to view it?
 * DIO Finance Analyst; they are the first and last point of contact for a submitted report.
+
+### 2021-06-29
+
+#### Odd one-off questions:
+* Ability to comment in a free form field for financial data would be beneficial for Submitter - Finance Analyst communication.
+* Could display summary sheet using expanding list/accordion component like with project list view.
+
+#### Individual Quarterly Reports:
+* Current fiscal year actuals are just a sum of sitting in ministry and JV'd to OCIO
+
+#### Summary Report:
+* Q1, Q2, and Q3 ministry summaries look similar and fields can likely be standardized.
+* Q4 ministry summaries can differ from the previous ones due to what the execs would want to see and it being the report that closes the fiscal year out.
+* Top table on the ministry summary sheet is a pivot table that pulls all of the values from the Quarterly Summary sheet to summarize it by ministry.
+* Duplicate charts on the Q3b summary example are just because one director wanted it ordered one way and another wanted it to be alphabetical.
+  * Finance Analyst says that everyone has mostly agreed on alphabetical ordering. Since we are using a database further options for ordering data and summaries are available to pursue as features in the future.
+  * There is no current standard for how to summarize data for ministries and what information to include. Most of what is included is based on what Finance Analyst thinks the directors might need; we have some freedom here to create our ministry summary views.
+* CR tracker is used for variance; if there is enough of a variance the project is entered into the tracker. This is a true/false column.
+* Fields to prioritize in summary sheet (the one that shows each project, not the ministry summary) are anything to do with budget & spend. The QR notes can be a couple of actions away.
