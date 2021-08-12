@@ -1,5 +1,3 @@
-# Limitations and Recommendations
-
 ## Database
 
 ### Relation of user and project
