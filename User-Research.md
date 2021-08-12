@@ -5,6 +5,8 @@
 - [Executive/Decision Maker](#executive)
 - [Site Admin](#site-admin)
 
+_See [interview notes](#interview-notes) to view research that personas are based off of._
+
 ## Ministry Submitter
 
 ## Finance Analyst
@@ -16,6 +18,10 @@
 ## Site Admin
 
 # Interview Notes
+
+* [Submitter](#submitter-interview-notes)
+* [Finance Analyst](#finance-analyst-interview-notes)
+* [Executive](#executive-interview-notes)
 
 ## Submitter Interview Notes:
 ### Report Submission Process:
@@ -278,3 +284,63 @@ Summary of points brought up:
   * There is no current standard for how to summarize data for ministries and what information to include. Most of what is included is based on what Finance Analyst thinks the directors might need; we have some freedom here to create our ministry summary views.
 * CR tracker is used for variance; if there is enough of a variance the project is entered into the tracker. This is a true/false column.
 * Fields to prioritize in summary sheet (the one that shows each project, not the ministry summary) are anything to do with budget & spend. The QR notes can be a couple of actions away.
+
+## Executive Interview Notes
+
+### 2021-06-02: Meeting With "Caroline"
+
+#### Caroline's Primary Goal When Reviewing Reports:
+To asses that we are making proper use of taxpayers' money and that project teams are on track to deliver what they said they would.
+
+#### Further goals for the reporting system improvement include:
+* Supporting teams to understand their own project and how they are performing so they reach out and ask for help when they need it. Fostering this relationship is important so teams can reach out when a problem is still relatively small and address it then to avoid having to have any difficult conversations if possible.
+* Allowing decision makers and those receiving these reports to identify issues early on to help support project teams to succeed.
+
+#### Points from Meeting:
+* It is assumed that once Caroline receives spreadsheets for a quarterly reporting period that they have been reviewed and approved by Finance Analyst.
+* Finance Analyst combines the info and identifies any issues and produces relevant information for Caroline.
+* Reports trickle in over a 2 week period via email.
+* Reports do not capture how a ministry is reporting outside of their financial health.
+* There is current dissatisfaction with the information that reports capture both from those reviewing the report and those submitting the reports.
+* It is also hard to compare reports with each other since summaries are currently siloed by ministry. Further ability to analyze and compare projects would be ideal.
+  * There are some projects that are shared between ministries but one ministry is selected to represent that project. 
+* An ideal satisfactory report includes the following:
+  * Clear to read as a user
+  * Information is rolled up at the top and then you can choose to dive into the detail
+  * There are preset views
+  * What is hitting the KPIs and what is not
+  * Ability to drill down into the data would be ideal, especially for the executives. Sometimes they may not have the time to wait for someone else to produce the information they need, so providing them with tools that are quick and effective would be a great benefit.
+  * How they perform financially is expressed accurately
+  * How they perform against objectives is expressed accurately
+  * Statistical variation is expected, but a way to identify meaningful variation would be useful and benefit everyone involved.
+  * A baseline of what performing means needs to be established, but this is on our sponsor’s end.
+  * Being able to track chronological order of reports is important.
+* These reports are picked up to discuss any issues with the ministry.
+  * Prior to this the team (Finance Analyst and Shashank’s team) will analyze and recommend actions and provide some level of interpretation.
+* What does performing look like? 2 things:
+  * Did they hit what they said they would achieve?
+    * Ex: a 2 year project is released in 5 phases and retires at 18 months. Did they do what they said they would complete?
+  * Did they achieve the outcomes for users they said they would?
+    * Ex: it currently takes a user 30 days to receive a license, project-x will reduce this time to 20 days. Did they achieve this outcome?
+    * Sometimes it can take some time after a project begins to start seeing the effects of the project on the user outcomes. There is often an adoption and learning phase where things can slow down before they improve.
+  * Also note that while budget is not Caroline's primary concern, she does still care about the budget.
+* Caroline has to do most of her work in 10 min slots between meetings, so the proposed solution should be as efficient as possible. Current method of searching for a report sent via email, opening it up, and then analyzing the contents is a pain point.
+* Shashank typically prepares content for presentations for Caroline, but the ability for her to play around with the data and gain a deeper understanding of it would be ideal.
+* Just quantitative data isn’t enough, data should also be qualitative.
+* Start simple to manage expectations.
+* A small amount of quality data is far more valuable than a large amount of confusing data.
+* Many projects have money from a range of sources such as the OCIO, Federal Funding, and other sources. This project is only concerned with capital funding from the OCIO envelope at this point.
+* Performance could additionally be measured by having the application create a burn up from milestones. We could also show trends of completed milestones. Being able to visually represent how close milestones are on a timeline would be useful.
+* Ministries sometimes ask for more money, but there is a limit to how much they can utilize. Simply providing excess funding will not improve performance or outcomes in many cases. DIO has a pretty good idea of what each ministries limit is for funding that they can effectively utilize.
+* Being able to track performance by ministry is important since some will have all their projects on track, some will constantly have everything a little bit off track, and others can be a mix of on track and off track projects.
+* If a project claims to achieve X but doesn’t meet their goals we want to be able to ask more questions.
+* Current status of reports should be clear when first viewing a report.
+* Quantifying milestone progress is a challenge. There will always be some variation but we can see if it is within performance expectations.
+* Agile milestones may not be detailed and they are often not normal sprint milestones. An example would be high level and along the lines of “completed a release”.
+* Ideally each project would have 3-5 output KPIs and 3-5 outcome KPIs
+* KPIs would be a small data set and we need to think about assumptions.
+* Agile projects often go over budget or run out of money, so being able to identify reporting criteria that support Agile teams better would benefit everyone involved.
+  * Creating some sort of Gantt chart or timeline would assist here.
+  * Planning for whole project milestones is tricky for Agile teams.
+  * No money planning of overall spend is a current issue.
+* Ideally Agile teams should have a plan for at least the next 6-10 months. There should be some tangibility to these plans.
