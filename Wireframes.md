@@ -18,6 +18,15 @@
 
 ![WS2 - List Projects: Menu Expanded](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS2-menu-expanded.png?raw=true)
 
+**WS3-a - Project Details: Project Info**
+
+![WS3-a - Project Details: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS3-a-project-details-project-info.png?raw=true)
+
+**WS3-e - Project Details: KPIs**
+
+![WS3-e - Project Details: KPIs](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS3-e-project-details-kpis.png?raw=true)
+
+
 **WS10-a - Report Details: Project Info**
 
 ![WS10-a - Report Details: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-a-qr-details-project-info.png?raw=true)
