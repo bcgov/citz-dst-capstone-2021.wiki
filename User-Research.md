@@ -1,9 +1,18 @@
 # Personas
 - [Ministry Submitter](#ministry-submitter)
+  * [Christina Allen](#christina-allen)
+  * [Luke Walters](#luke-walters)
 - [DIO Finance Analyst](#finance-analyst)
+  * [Jason Newman](#jason-newman)
+  * [Mary Mulnch](#mary-mulnch)
 - [DIO Data Analyst](#data-analyst)
+  * [Kim Ye](#kim-ye)
 - [Executive/Decision Maker](#executive)
+  * [Caroline Smith](#caroline-smith)
+  * [Richard Ire](#richard-ire)
+  * [Ruth Spicer](#ruth-spicer)
 - [Site Admin](#site-admin)
+  * [Derek Tule](#derek-tule)
 
 _See [interview notes](#interview-notes) to view research that personas are based off of._
 
