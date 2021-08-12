@@ -47,7 +47,7 @@
 
 ## Executives
 
-- [ ] View statistics
+- [ ] View statistics - Dashboard
   - [ ] KPI progress trends
   - [ ] Forecasted vs expected cost trends
   - [ ] Budgets by ministries
@@ -69,7 +69,7 @@
 
 ## System features
 
-- [ ] Report comment threads
+- [ ] Comments on report
 
 - [ ] Notifications
   - [ ] View notifications
@@ -82,6 +82,8 @@
     - [ ] Report submission
     - [ ] Report update
     - [ ] Review update
+
+- [ ] Change history
 
 - [X] REST APIs
 
