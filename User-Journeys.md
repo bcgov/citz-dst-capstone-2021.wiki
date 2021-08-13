@@ -20,9 +20,30 @@ The journeys explored in this project center around the [Submitter](https://gith
 
 ![Submitter Completes and Submits a Quarterly Report](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/client/src/assets/images/about/journey_2_submit_report.jpg?raw=true)
 
+**Obtain and Analyze Status Reporting Information**
+1. Submitter contacts relevant stakeholders, such as PMs, Finance Team, etc.
+2. Submitter analyzes information for integrity by confirming with team to ensure data accuracy.
+3. Submitter obtains the current DIO quarterly reporting template by logging into the system and selecting the start report option.
+
+**Prepare and Submit Status Reporting Information**
+1. Submitter enters data into template using data gathered from team.
+2. Submitter reviews data entered with stakeholders, project team, portfolio managers, etc.
+3. Submitter addresses any error messages or warnings before submitting data to the system for processing.
+
 ## Finance Analyst Reviews Single Report
 
 ![Finance Analyst Reviews Quarterly Report](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/client/src/assets/images/about/journey_3_review_report.jpg?raw=true)
+
+**Obtain Quarterly Report**
+1. Finance Analyst logs into application.
+2. Finance Analyst selects report to review from list of submitted reports.
+
+**Review Quarterly Report**
+1. Finance Analyst skims project information for any obvious issues; confirms percent complete is within expectations.
+2. Finance Analyst assesses status summary cards and KPIs to assess the overall health of the project.
+3. Finance Analyst reviews the financials by assessing budget and spend; ensures variance is within an acceptable range.
+4. Finance Analyst reviews milestones and objectives and assesses their statuses, completion dates, and comments that provide context.
+5. Finance Analyst ensures QR notes entered reflect the health of the project before approving the report or flagging it for follow up.
 
 ## Finance Analyst Aggregates Quarterly Reporting Data
 > ⚠️ This journey is not completed, but focuses on replacing manual processes through the use of automation.
