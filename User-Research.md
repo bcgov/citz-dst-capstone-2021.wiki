@@ -247,7 +247,7 @@ Intelligence - 3/5
 The Data Analyst is responsible for querying reporting data and performing audit oversight. An Auditor can be considered a Data Analyst in the context of this application.
 
 ### Kim Ye
-> We did not conduct a formal interview on the Data Analyst or Auditor, so this is a partial persona.
+> ⚠️  We did not conduct a formal interview on the Data Analyst or Auditor, so this is a partial persona.
 
 **Key Goals:**
 
