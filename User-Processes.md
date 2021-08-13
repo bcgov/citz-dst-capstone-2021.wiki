@@ -330,11 +330,11 @@ Select the **Start Report** button to begin the process of completing a quarterl
 
 The first step is where the user confirms that they are reporting on the correct project and that the information for that project is accurate and up to date.
 
-![Report Form Step 1a](./images/screen-report-step-1a.png)
+![Report Form Step 1a](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-report-step-1a.png?raw=true)
 
 Inspect the information visually and confirm that it is accurate and up to date.
 
-![Report Form Step 1b](./images/screen-report-step-1b.png)
+![Report Form Step 1b](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-report-step-1b.png?raw=true)
 
 Select the confirmation checkbox if information is current and accurate.
 
@@ -346,7 +346,7 @@ Select the **Next** button to continue to the next step.
 
 The status summary provides an overview of a project's health based on the Submitter's understanding of the project. There is an **Overall Project Status** status as well as **Scope**, **Budget**, **Schedule**, and **Other Issues or Risks** statuses. Comments are welcome but not required unless a status is *Yellow*, *Red*, or trending down.
 
-![Report Form Step 2a](./images/screen-report-step-2a.png)
+![Report Form Step 2a](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-report-step-2a.png?raw=true)
 
 Update the statuses based on your project's performance using the following definitions:
 
@@ -378,7 +378,7 @@ Select the **Next** button once all statuses have been updated to advance to the
 
 The financial information for a project is entered at this step. Submitters report on the finances for the current fiscal year and the overall project.
 
-![Report Form Step 3a](./images/screen-report-step-3a.png)
+![Report Form Step 3a](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-report-step-3a.png?raw=true)
 
 Enter the financial information for the current fiscal year into the form.
 
@@ -406,7 +406,7 @@ Select the **Next** button once financial information is entered to proceed to t
 
 Business case objectives are reported on at this step. A project's objectives are displayed where the Submitter can update the status, target completion date, and add comments to provide context.
 
-![Report Form Step 4a](./images/screen-report-step-4a.png)
+![Report Form Step 4a](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-report-step-4a.png?raw=true)
 
 Update an objective's status by selecting a status from the **Status** dropdown.
 
@@ -425,7 +425,7 @@ Select the **Next** button once all objectives are updated to proceed to the nex
 
 Key milestones are reported on at this step. A project's milestones are displayed where the Submitter can update the status, progress, start date, planned finish date, and add comments to provide context.
 
-![Report Form Step 5a](./images/screen-report-step-5a.png)
+![Report Form Step 5a](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-report-step-5a.png?raw=true)
 
 Update a milestone's status by selecting a status from the **Status** dropdown.
 
@@ -447,7 +447,7 @@ Select the **Next** button once all milestones are updated to proceed to the nex
 
 KPIs are reported on at this step. A project's KPIs are displayed where the Submitter can update the progress of that KPI.
 
-![Report Form Step 6a](./images/screen-report-step-6a.png)
+![Report Form Step 6a](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-report-step-6a.png?raw=true)
 
 Update a KPI's progress in the **Progress** field.
 
@@ -459,7 +459,7 @@ Select the **Save** button once all KPIs are updated to proceed to a view of the
 
 Review the report information with relevant team members and stakeholders.
 
-![Report Submission Step](./images/screen-report-submission-step.png)
+![Report Submission Step](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-report-submission-step.png?raw=true)
 
 Select the **Edit** button above the report tabs to make changes. This will return the user to the report form where they can make changes.
 
@@ -482,13 +482,13 @@ Submitted quarterly reports must be reviewed by a Finance Analyst. Our applicati
 
 While logged in as a Finance Analyst, the user should see a dashboard that shows a breakdown of the quarterly report states for the current reporting period.
 
-![Finance Analyst Dashboard](./images/screen-fa-dashboard.png)
+![Finance Analyst Dashboard](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-fa-dashboard.png?raw=true)
 
 > :warning: reports are not separated by reporting period in this POC prototype. Future iterations will only display reports for the current reporting period in the summary.
 
 Select the **Review Reports** button to navigate to a list of submitted reports to review.
 
-![Reports to Review List](./images/screen-review-reports.png)
+![Reports to Review List](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-review-reports.png?raw=true)
 
 Select the downward arrow of a report you wish to review to expand financial details.
 
@@ -496,13 +496,13 @@ Select the downward arrow of a report you wish to review to expand financial det
 
 Select the **Review Report** button to navigate to the report details and begin the review process.
 
-![Review Report 1a](./images/screen-review-report-1a.png)
+![Review Report 1a](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-review-report-1a.png?raw=true)
 
 > The review report view is the same for the Finance Analyst as the report details view for all users, except that it has a panel for the reviewer to add notes and mark a report as approved or flag it for follow up.
 
 Select the round comment icon on the right hand side of the screen to open the reviewer panel.
 
-![Review Report 1b](./images/screen-review-report-1b.png)
+![Review Report 1b](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/screen-review-report-1b.png?raw=true)
 
 Enter any notes about the report in the **QR Notes** field.
 
