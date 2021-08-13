@@ -164,3 +164,13 @@
 **WFA6 - Ministry Quarterly Report Summary**
 
 ![WFA6 - Ministry Quarterly Report Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA6-ministry-quarterly-report-summary.png?raw=true)
+
+## Additional KPI Frames
+
+**KPI Card Variations**
+
+![KPI Card Variations](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/kpi-card-variations.png?raw=true)
+
+**Project Details KPI View With Analytics**
+
+![Project Details KPI View With Analytics](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/project-details-kpi-with-analytics.png?raw=true)
