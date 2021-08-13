@@ -122,7 +122,7 @@ The connection information to the local Docker container is already set in `app/
 
 #### Restore existing data
 
-If you have backup files, see [Restore data using mongorestore](./database.md#Restore-data-using-mongorestore).
+If you have backup files, see [Restore data using mongorestore](RDSI-Database-on-MongoDB#Restore-data-using-mongorestore).
 
 ### Run Backend API server
 
@@ -171,8 +171,8 @@ export const API = {
 
 Go to [http://localhost:3000](http://localhost:3000).
 
-You may want to read [User Processes](./user-processes.md) to learn how to sign up, login, create a project, and submit a report.
+You may want to read [User Processes](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/user-processes.md) to learn how to sign up, login, create a project, and submit a report.
 
 ## Conclusion
 
-Now you have your own version of RDSI application and can modify or improve as you want. To deploy your version to production, refer to [Deployment](De).
+Now you have your own version of RDSI application and can modify or improve as you want. To deploy your version to production, refer to [Deployment](Deployment-Process).
