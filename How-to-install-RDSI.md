@@ -171,7 +171,7 @@ export const API = {
 
 Go to [http://localhost:3000](http://localhost:3000).
 
-You may want to read [User Processes](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/user-processes.md) to learn how to sign up, login, create a project, and submit a report.
+You may want to read [User Processes](https://github.com/bcgov/citz-dst-capstone-2021/wiki/User-Processes) to learn how to sign up, login, create a project, and submit a report.
 
 ## Conclusion
 
