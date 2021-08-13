@@ -134,13 +134,19 @@
 
 ### WS4-c - Submit Quarterly Report Form: Finance Info
 
+> Implementation of this screen at end of Capstone uses number fields for each value. Any fields that are calculated from other fields are disabled but display live updates when other fields are updated to show totals.
+
 ![WS4-c - Submit Quarterly Report Form: Finance Info ](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-c-submit-qr-financial-info.png?raw=true)
 
 ### WS4-c - Submit Quarterly Report Form: Finance Info - Alt 1
 
+> Alternate layout with Current FY actuals sum displayed below "sitting in ministry" and "JV'd to OCIO"
+
 ![WS4-c - Submit Quarterly Report Form: Finance Info - Alt 1](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-c-submit-qr-financial-info-alt-1.png?raw=true)
 
 ### WS4-c - Submit Quarterly Report Form: Finance Info - Alt 2
+
+> Alternate layout for financial info with comment field included to allow Submitter to provide context to financials.
 
 ![WS4-c - Submit Quarterly Report Form: Finance Info - Alt 2](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-c-submit-qr-financial-info-alt-2.png?raw=true)
 
