@@ -38,6 +38,39 @@
 
 ![WS3-b - Project Details: Quarterly Reports List](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS3-b-project-details-quarterly-reports.png?raw=true)
 
+**WS4-a - Submit Quarterly Report Form: Project Info**
+
+![WS4-a - Submit Quarterly Report Form: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-a-submit-qr-project-info.png?raw=true)
+
+**WS4-b - Submit Quarterly Report Form: Status Summary**
+
+![WS4-b - Submit Quarterly Report Form: Status Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-b-submit-qr-status-summary.png?raw=true)
+
+**WS4-c - Submit Quarterly Report Form: Finance Info **
+
+![WS4-c - Submit Quarterly Report Form: Finance Info ](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-c-submit-qr-financial-info.png?raw=true)
+
+**WS4-c - Submit Quarterly Report Form: Finance Info - Alt 1**
+
+![WS4-c - Submit Quarterly Report Form: Finance Info - Alt 1](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-c-submit-qr-financial-info-alt-1.png?raw=true)
+
+**WS4-c - Submit Quarterly Report Form: Finance Info - Alt 2**
+
+![WS4-c - Submit Quarterly Report Form: Finance Info - Alt 2](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-c-submit-qr-financial-info-alt-2.png?raw=true)
+
+**WS4-d - Submit Quarterly Report Form: Objectives**
+
+![WS4-d - Submit Quarterly Report Form: Objectives](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-d-submit-qr-objectives.png?raw=true)
+
+**WS4-e - Submit Quarterly Report Form: Key Milestones**
+
+![WS4-e - Submit Quarterly Report Form: Key Milestones](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-e-submit-qr-key-milestones.png?raw=true)
+
+**WS4-f - Submit Quarterly Report Form: KPIs**
+
+![WS4-f - Submit Quarterly Report Form: KPIs](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-f-submit-qr-kpis.png?raw=true)
+
+
 **WS10-a - Report Details: Project Info**
 
 ![WS10-a - Report Details: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-a-qr-details-project-info.png?raw=true)
