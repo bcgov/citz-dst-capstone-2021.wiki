@@ -1,5 +1,11 @@
 # Wireframes
 
+- [Common Frames](#common-frames)
+  -[]()
+- [Submitter Frames](#submitter-frames)
+- [Finance Analyst Frames](#finance-analyst-frames)
+- [Additional KPI Frames](#additional-kpi-frames)
+
 ![Front End Flow Diagram](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/diagrams/front-end-flow-diagram.jpg?raw=true)
 
 ## Common Frames
