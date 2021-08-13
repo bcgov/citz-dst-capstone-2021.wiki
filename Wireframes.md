@@ -3,7 +3,7 @@
 - [Common Frames](#common-frames)
   - [Sign In View](#sign-in-view)
 - [Submitter Frames](#submitter-frames)
-  - [WS2 - List Projects](#ws2-list-projects)
+  - [WS2 - List Projects](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Wireframes#ws2---list-projects)
 - [Finance Analyst Frames](#finance-analyst-frames)
 - [Additional KPI Frames](#additional-kpi-frames)
 
