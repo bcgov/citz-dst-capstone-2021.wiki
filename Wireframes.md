@@ -8,7 +8,7 @@
   * [WS5-a - Create Project Form: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Wireframes#ws5-a---create-project-form-project-info)
   * [WS5-b - Create Project Form: Project Contacts](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Wireframes#ws5-b---create-project-form-project-contacts)
   * [WS5-c - Create Project Form: Timeline Info](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Wireframes#ws5-c---create-project-form-timeline-info)
-  * [WS3-c - Create Project Form: Timeline Info - Alt 1](https://github.com/bcgov/citz-dst-capstone-2021/raw/main/app/docs/wireframes/WS5-c-create-project-timeline-info-alt.png?raw=true)
+  * [WS5-c - Create Project Form: Timeline Info - Alt 1](https://github.com/bcgov/citz-dst-capstone-2021/raw/main/app/docs/wireframes/WS5-c-create-project-timeline-info-alt.png?raw=true)
   * [WS8 - New Milestone Form](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Wireframes#ws8---new-milestone-form)
   * [WS5-d - Create Project Form: Objectives](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Wireframes#ws5-d---create-project-form-objectives)
   * [WS7 - New Business Case Objective Form](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Wireframes#ws7---new-business-case-objective-form)
@@ -46,6 +46,8 @@
   * [KPI Card Variations](#kpi-card-variations)
   * [Project Details KPI View With Analytics](#project-details-kpi-view-with-analytics)
 
+## Front End Flow Diagram
+
 ![Front End Flow Diagram](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/diagrams/front-end-flow-diagram.jpg?raw=true)
 
 ## Common Frames
@@ -76,9 +78,11 @@
 
 ![WS5-c - Create Project Form: Timeline Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-c-create-project-timeline-info.png?raw=true)
 
-### WS3-c - Create Project Form: Timeline Info - Alt 1
+### WS5-c - Create Project Form: Timeline Info - Alt 1
 
-![WS3-c - Create Project Form: Timeline Info - Alt 1](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-c-create-project-timeline-info-alt.png?raw=true)
+> Alternate layout that could be used to reduce scrolling for projects that have a long list of milestones. Similar layout could be repurposed for Business case Objectives and KPIs.
+
+![WS5-c - Create Project Form: Timeline Info - Alt 1](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-c-create-project-timeline-info-alt.png?raw=true)
 
 ### WS8 - New Milestone Form
 
