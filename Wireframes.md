@@ -18,6 +18,42 @@
 
 ![WS2 - List Projects: Menu Expanded](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS2-menu-expanded.png?raw=true)
 
+**WS5-a - Create Project Form: Project Info**
+
+![WS5-a - Create Project Form: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-a-create-project-project-info.png?raw=true)
+
+**WS5-b - Create Project Form: Project Contacts**
+
+![WS5-b - Create Project Form: Project Contacts](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-b-create-project-project-contacts.png?raw=true)
+
+**WS5-c - Create Project Form: Timeline Info**
+
+![WS5-c - Create Project Form: Timeline Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-c-create-project-timeline-info.png?raw=true)
+
+**WS3-c - Create Project Form: Timeline Info - Alt 1**
+
+![WS3-c - Create Project Form: Timeline Info - Alt 1](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-c-create-project-timeline-info-alt.png?raw=true)
+
+**WS8 - New Milestone Form**
+
+![WS8 - New Milestone Form](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS8-new-milestone.png?raw=true)
+
+**WS5-d - Create Project Form: Objectives**
+
+![WS5-d - Create Project Form: Objectives](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-d-create-project-objectives.png?raw=true)
+
+**WS7 - New Business Case Objective Form**
+
+![WS7 - New Business Case Objective Form](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS7-new-business-case-objective.png?raw=true)
+
+**WS5-e - Create Project Form: KPIs**
+
+![WS5-e - Create Project Form: KPIs](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-e-create-project-kpis.png?raw=true)
+
+**WS9 - New KPI Form**
+
+![WS9 - New KPI Form](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS9-new-kpi.png?raw=true)
+
 **WS3-a - Project Details: Project Info**
 
 ![WS3-a - Project Details: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS3-a-project-details-project-info.png?raw=true)
