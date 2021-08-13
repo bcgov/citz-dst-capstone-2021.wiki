@@ -1,8 +1,9 @@
 # Wireframes
 
 - [Common Frames](#common-frames)
-  -[]()
+  - [Sign In View](#sign-in-view)
 - [Submitter Frames](#submitter-frames)
+  - [WS2 - List Projects](#ws2-list-projects)
 - [Finance Analyst Frames](#finance-analyst-frames)
 - [Additional KPI Frames](#additional-kpi-frames)
 
@@ -10,173 +11,172 @@
 
 ## Common Frames
 
-**Sign In View**
+### Sign In View
 
 ![sign in wireframe](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WF-home-sign-in.png?raw=true)
 
 ## Submitter Frames
 
-**WS2 - List Projects**
+### WS2 - List Projects
 
 ![WS2 - List Projects](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS2-list-projects.png?raw=true)
 
-**WS2 - List Projects: Menu Expanded**
+### WS2 - List Projects: Menu Expanded
 
 ![WS2 - List Projects: Menu Expanded](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS2-menu-expanded.png?raw=true)
 
-**WS5-a - Create Project Form: Project Info**
+### WS5-a - Create Project Form: Project Info
 
 ![WS5-a - Create Project Form: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-a-create-project-project-info.png?raw=true)
 
-**WS5-b - Create Project Form: Project Contacts**
+### WS5-b - Create Project Form: Project Contacts
 
 ![WS5-b - Create Project Form: Project Contacts](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-b-create-project-project-contacts.png?raw=true)
 
-**WS5-c - Create Project Form: Timeline Info**
+### WS5-c - Create Project Form: Timeline Info
 
 ![WS5-c - Create Project Form: Timeline Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-c-create-project-timeline-info.png?raw=true)
 
-**WS3-c - Create Project Form: Timeline Info - Alt 1**
+### WS3-c - Create Project Form: Timeline Info - Alt 1
 
 ![WS3-c - Create Project Form: Timeline Info - Alt 1](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-c-create-project-timeline-info-alt.png?raw=true)
 
-**WS8 - New Milestone Form**
+### WS8 - New Milestone Form
 
 ![WS8 - New Milestone Form](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS8-new-milestone.png?raw=true)
 
-**WS5-d - Create Project Form: Objectives**
+### WS5-d - Create Project Form: Objectives
 
 ![WS5-d - Create Project Form: Objectives](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-d-create-project-objectives.png?raw=true)
 
-**WS7 - New Business Case Objective Form**
+### WS7 - New Business Case Objective Form
 
 ![WS7 - New Business Case Objective Form](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS7-new-business-case-objective.png?raw=true)
 
-**WS5-e - Create Project Form: KPIs**
+### WS5-e - Create Project Form: KPIs
 
 ![WS5-e - Create Project Form: KPIs](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS5-e-create-project-kpis.png?raw=true)
 
-**WS9 - New KPI Form**
+### WS9 - New KPI Form
 
 ![WS9 - New KPI Form](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS9-new-kpi.png?raw=true)
 
-**WS3-a - Project Details: Project Info**
+### WS3-a - Project Details: Project Info
 
 ![WS3-a - Project Details: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS3-a-project-details-project-info.png?raw=true)
 
-**WS3-e - Project Details: KPIs**
+### WS3-e - Project Details: KPIs
 
 ![WS3-e - Project Details: KPIs](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS3-e-project-details-kpis.png?raw=true)
 
-**WS3-c - Project Details: Milestones**
+### WS3-c - Project Details: Milestones
 
 ![WS3-c - Project Details: Milestones](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS3-c-project-details-milestones.png?raw=true)
 
-**WS3-d - Project Details: Objectives**
+### WS3-d - Project Details: Objectives
 
 ![WS3-d - Project Details: Objectives](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS3-d-project-details-objectives.png?raw=true)
 
-**WS3-b - Project Details: Quarterly Reports List**
+### WS3-b - Project Details: Quarterly Reports List
 
 ![WS3-b - Project Details: Quarterly Reports List](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS3-b-project-details-quarterly-reports.png?raw=true)
 
-**WS4-a - Submit Quarterly Report Form: Project Info**
+### WS4-a - Submit Quarterly Report Form: Project Info
 
 ![WS4-a - Submit Quarterly Report Form: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-a-submit-qr-project-info.png?raw=true)
 
-**WS4-b - Submit Quarterly Report Form: Status Summary**
+### WS4-b - Submit Quarterly Report Form: Status Summary
 
 ![WS4-b - Submit Quarterly Report Form: Status Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-b-submit-qr-status-summary.png?raw=true)
 
-**WS4-c - Submit Quarterly Report Form: Finance Info **
+### WS4-c - Submit Quarterly Report Form: Finance Info
 
 ![WS4-c - Submit Quarterly Report Form: Finance Info ](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-c-submit-qr-financial-info.png?raw=true)
 
-**WS4-c - Submit Quarterly Report Form: Finance Info - Alt 1**
+### WS4-c - Submit Quarterly Report Form: Finance Info - Alt 1
 
 ![WS4-c - Submit Quarterly Report Form: Finance Info - Alt 1](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-c-submit-qr-financial-info-alt-1.png?raw=true)
 
-**WS4-c - Submit Quarterly Report Form: Finance Info - Alt 2**
+### WS4-c - Submit Quarterly Report Form: Finance Info - Alt 2
 
 ![WS4-c - Submit Quarterly Report Form: Finance Info - Alt 2](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-c-submit-qr-financial-info-alt-2.png?raw=true)
 
-**WS4-d - Submit Quarterly Report Form: Objectives**
+### WS4-d - Submit Quarterly Report Form: Objectives
 
 ![WS4-d - Submit Quarterly Report Form: Objectives](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-d-submit-qr-objectives.png?raw=true)
 
-**WS4-e - Submit Quarterly Report Form: Key Milestones**
+### WS4-e - Submit Quarterly Report Form: Key Milestones
 
 ![WS4-e - Submit Quarterly Report Form: Key Milestones](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-e-submit-qr-key-milestones.png?raw=true)
 
-**WS4-f - Submit Quarterly Report Form: KPIs**
+### WS4-f - Submit Quarterly Report Form: KPIs
 
 ![WS4-f - Submit Quarterly Report Form: KPIs](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS4-f-submit-qr-kpis.png?raw=true)
 
-
-**WS10-a - Report Details: Project Info**
+### WS10-a - Report Details: Project Info
 
 ![WS10-a - Report Details: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-a-qr-details-project-info.png?raw=true)
 
-**WS10-b - Report Details: Status Summary**
+### WS10-b - Report Details: Status Summary
 
 ![WS10-b - Report Details: Status Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-b-qr-details-status-summary.png?raw=true)
 
-**WS10-c - Report Details: Finance Info**
+### WS10-c - Report Details: Finance Info
 
 ![WS10-c - Report Details: Finance Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-c-qr-details-finance-info.png?raw=true)
 
-**WS10-d - Report Details: Milestones**
+### WS10-d - Report Details: Milestones
 
 ![WS10-d - Report Details: Milestones](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-d-qr-details-milestones.png?raw=true)
 
-**WS10-e - Report Details: Objectives**
+### WS10-e - Report Details: Objectives
 
 ![WS10-e - Report Details: Objectives](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WS10-e-qr-details-objectives.png?raw=true)
 
 ## Finance Analyst Frames
 
-**WFA1 - Finance Analyst Dashboard**
+### WFA1 - Finance Analyst Dashboard
 
 ![WFA1 - Finance Analyst Dashboard](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA1-finance-analyst-dashboard.png?raw=true)
 
-**WFA2 - Reports to Review**
+### WFA2 - Reports to Review
 
 ![WFA2 - Reports to Review](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA2-reports-to-review.png?raw=true)
 
-**WFA3-a - Review Report: Project Info**
+### WFA3-a - Review Report: Project Info
 
 ![WFA3-a - Review Report: Project Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA3-a-review-report-project-info.png?raw=true)
 
-**WFA3-b - Review Report - Status Summary**
+### WFA3-b - Review Report - Status Summary
 
 ![WFA3-b - Review Report - Status Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA3-b-review-report-status-summary.png?raw=true)
 
-**WFA3-c - Review Report - Finance Info**
+### WFA3-c - Review Report - Finance Info
 
 ![WFA3-c - Review Report - Finance Info](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA3-c-review-report-finance-info.png?raw=true)
 
-**WFA3-d - Review Report - Objectives**
+### WFA3-d - Review Report - Objectives
 
 ![WFA3-d - Review Report - Objectives](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA3-d-review-report-objectives.png?raw=true)
 
-**WFA3-e - Review Report - Milestones**
+### WFA3-e - Review Report - Milestones
 
 ![WFA3-e - Review Report - Milestones](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA3-e-review-report-milestones.png?raw=true)
 
-**WFA5 - Quarterly Report Summary**
+### WFA5 - Quarterly Report Summary
 
 ![WFA5 - Quarterly Report Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA5-quarterly-report-summary.png?raw=true)
 
-**WFA6 - Ministry Quarterly Report Summary**
+### WFA6 - Ministry Quarterly Report Summary
 
 ![WFA6 - Ministry Quarterly Report Summary](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/WFA6-ministry-quarterly-report-summary.png?raw=true)
 
 ## Additional KPI Frames
 
-**KPI Card Variations**
+### KPI Card Variations
 
 ![KPI Card Variations](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/kpi-card-variations.png?raw=true)
 
-**Project Details KPI View With Analytics**
+### Project Details KPI View With Analytics
 
 ![Project Details KPI View With Analytics](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/wireframes/project-details-kpi-with-analytics.png?raw=true)
