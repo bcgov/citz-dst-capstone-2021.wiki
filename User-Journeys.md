@@ -46,4 +46,36 @@ The journeys explored in this project center around the [Submitter](https://gith
 5. Finance Analyst ensures QR notes entered reflect the health of the project before approving the report or flagging it for follow up.
 
 ## Finance Analyst Aggregates Quarterly Reporting Data
-> ⚠️ This journey is not completed, but focuses on replacing manual processes through the use of automation.
+> ⚠️ This journey is not completed, but focuses on replacing manual processes through the use of automation. Instead we have included the existing journey as we mapped it along with any opportunities we identified. Note that the first portion of this journey was broken off to create the [Finance Analyst Reviews Single Report](#finance-analyst-reviews-single-report) journey.
+
+**Obtain Quarterly Reports**
+1. Reach Out To/Contact Submitters
+  - Jason: Sends out reminder email to all submitters when it is time to submit a quarterly report.
+  - Mary: Sends out reminder email if Jason is away.
+> 💡 Opportunity: Automate Email Notification
+2. Receive Quarterly Reports from Submitters
+  - Jason: Receives reports from submitters via email.
+  - Mary: Forwards any reports received to Jason.
+> 💡 Opportunity: Improve Report Submission
+
+**Prepare and Analyze Reports**
+1. Review Reports Individually
+  - Jason: Spends about 15-20 minutes reviewing each report for areas of concern such as overall status, milestone statuses, and variance to budget.
+  - Mary: Spends about 30-40 minutes reviewing each report for areas of concern such as overall status, milestone statuses, and variance to budget.
+2. Compare Reports to Previous Reports for Consistency.
+  - Jason: Compares current reports to reports from previous quarters for each project. Checks for data inconsistencies and un-tracked changes such as milestone dates.
+  - Mary: 
+Compares current reports to reports from previous quarters for each project. Checks for data inconsistencies and un-tracked changes such as milestone dates.
+> 💡 Opportunity: Automate Comparison Process
+
+**Summarize and Aggregate Data**
+1. Enter Report Data Into Master Summary Sheet
+  - Jason: 
+Compares current reports to reports from previous quarters for each project. Checks for data inconsistencies and un-tracked changes such as milestone dates.
+  - Mary: N/A
+> 💡 Opportunity: Improve Data Entry Process
+2. Aggregate Data for Summarization of Quarterly Reporting Data per Ministry
+  - Jason: 
+Compares current reports to reports from previous quarters for each project. Checks for data inconsistencies and un-tracked changes such as milestone dates.
+  - Mary: N/A
+> 💡 Opportunity: Improve Summarization Process
