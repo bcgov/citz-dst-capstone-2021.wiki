@@ -26,7 +26,7 @@ All documents and sub-documents have an `id`(_id) field. In addition to the fiel
 
 [RDSI Schema](https://dbdiagram.io/d/60d132d20c1ff875fcd5d83b)
 
-[[https://github.com/bcgov/citz-dst-capstone-2021/tree/main/app/docs/images/relational-diagram.png|relational-diagram]]
+[[https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/images/relational-diagram.png|relational-diagram]]
 
 > :warning: UserProjectRole table is not implemented.
 
