@@ -12,10 +12,10 @@ Welcome to the citz-dst-capstone-2021 wiki!
         + **Front Dev Team:** Samara Flueck & Sunghwan Park
         + **Back Dev Team:** Sunghwan Park
         + **Dev Ops:** Poornima Sivanand & Sunghwan Park
-        ![Organization Chart](./app/docs/diagrams/organization-chart.jpg)
+        ![Organization Chart](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/diagrams/organization-chart.jpg?raw=true)
 - [X] [Requirements](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/projectPortfolio/reportsSubmitted/Team%20RDSI%20-%20Products%20Requirement%20Document.pdf)
 - [X] Design & Architecture
-	- [X] [Interviews](https://github.com/bcgov/citz-dst-capstone-2021/wiki/User-Research#interview-notes)
+    - [X] [Interviews](https://github.com/bcgov/citz-dst-capstone-2021/wiki/User-Research#interview-notes)
     - [X] [Personas](https://github.com/bcgov/citz-dst-capstone-2021/wiki/User-Research#personas)
     - [x] [Journeys](https://github.com/bcgov/citz-dst-capstone-2021/wiki/User-Journeys#finance-analyst-reviews-single-report)
     - [X] [Wireframes](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Wireframes)
@@ -25,15 +25,22 @@ Welcome to the citz-dst-capstone-2021 wiki!
 - [X] [User Processes](https://github.com/bcgov/citz-dst-capstone-2021/wiki/User-Processes)
 - [X] Solution Architecture
     - [X] [Diagram](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/diagrams/solution-architecture.jpg?raw=true)
-    - [X] [Front-end Dependencies](./app/client/package-lock.json)
-    - [X] [API Server Dependencies](./app/server/package-lock.json)
+    - [X] [Front-end Dependencies](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/client/package-lock.json)
+    - [X] [API Server Dependencies](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/server/package-lock.json)
     - [X] [APIs](https://rdsi-server.adccd1-prod.apps.silver.devops.gov.bc.ca/api-docs/)
     - [X] [Installation](https://github.com/bcgov/citz-dst-capstone-2021/wiki/How-to-install-RDSI)
     - [X] [Deployment](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Deployment-Process)
     - [X] [MongoDB Backup and Restore](https://github.com/bcgov/citz-dst-capstone-2021/wiki/RDSI-Database-on-MongoDB)
-    - [X] [Style Guides](./app/docs/style-guides.md)
+    - [X] [Style Guides](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/style-guides.md)
     - [ ] TODO: Code Review Checklist
 - [X] [Project Portfolio](https://github.com/bcgov/citz-dst-capstone-2021/tree/main/app/docs/projectPortfolio)
+    - [X] [Project Charter](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/projectPortfolio/reportsSubmitted/Team%20RDSI%20-%20Project%20Charter.pdf)
+    - [X] [Status Report](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/projectPortfolio/reportsSubmitted/Team%20RDSI%20-%20Written%20Progress%20Report.pdf)
+    - [X] [Products Requirement Document](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/projectPortfolio/reportsSubmitted/Team%20RDSI%20-%20Products%20Requirement%20Document.pdf)
+    - [X] [Final Report](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/projectPortfolio/reportsSubmitted/Team%20RDSI%20-%20Final%20Report.pdf)
+    - [X] [Final Presentation Slides](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/projectPortfolio/presentationDecks/Team%20RDSI%20-%20Final%20Presentation.pdf)
+    - [X] [Weekly Status Reports](https://github.com/bcgov/citz-dst-capstone-2021/tree/main/app/docs/projectPortfolio/weeklyReports)
+    - [X] [Meeting Notes](https://github.com/bcgov/citz-dst-capstone-2021/tree/main/app/docs/projectPortfolio/meetingNotes)
 - [X] [Recommendations/Lessons Learned](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Limitations-and-Recommendations)
 
 # The Business Problem
