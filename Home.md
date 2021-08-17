@@ -24,7 +24,7 @@ Welcome to the citz-dst-capstone-2021 wiki!
     - [X] [Architectural Decision Log](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Architectural-Decision-Log)
 - [X] [User Processes](https://github.com/bcgov/citz-dst-capstone-2021/wiki/User-Processes)
 - [X] Solution Architecture
-	- [X] [Diagram](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/diagrams/solution-architecture.jpg?raw=true)
+    - [X] [Diagram](https://github.com/bcgov/citz-dst-capstone-2021/blob/main/app/docs/diagrams/solution-architecture.jpg?raw=true)
     - [X] [Front-end Dependencies](./app/client/package-lock.json)
     - [X] [API Server Dependencies](./app/server/package-lock.json)
     - [X] [APIs](https://rdsi-server.adccd1-prod.apps.silver.devops.gov.bc.ca/api-docs/)
@@ -32,6 +32,7 @@ Welcome to the citz-dst-capstone-2021 wiki!
     - [X] [Deployment](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Deployment-Process)
     - [X] [MongoDB Backup and Restore](https://github.com/bcgov/citz-dst-capstone-2021/wiki/RDSI-Database-on-MongoDB)
     - [X] [Style Guides](./app/docs/style-guides.md)
+    - [ ] TODO: Code Review Checklist
 - [X] [Project Portfolio](https://github.com/bcgov/citz-dst-capstone-2021/tree/main/app/docs/projectPortfolio)
 - [X] [Recommendations/Lessons Learned](https://github.com/bcgov/citz-dst-capstone-2021/wiki/Limitations-and-Recommendations)
 
